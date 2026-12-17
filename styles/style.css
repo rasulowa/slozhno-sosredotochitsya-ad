@@ -6,6 +6,7 @@
 
 .page {
   background-color: var(--color-bg, #000633);
+  background-attachment: fixed;
   color: var(--color-text, #f3f0ff);
   font-family: var(--font-family, monospace);
   font-size: 16px;
