@@ -1,4 +1,43 @@
 /*
   Переменные для вашего проекта
-  и их переопределение под различные устройства
+  и их переопределение под различные устройства.
+  Цвета схем лежат в light.css и dark.css.
 */
+
+:root {
+  --font-family: "IBM Plex Mono", "Courier New", monospace;
+  --line-height: 1.5;
+
+  --section-height: 100vh;
+  --section-min-height: 600px;
+
+  --content-padding: 80px;
+  --section-gap: 120px;
+  --gap: 24px;
+
+  --frame-offset: 24px;
+  --frame-size: 80px;
+  --frame-thickness: 6px;
+
+  --radius: 16px;
+  --transition-duration: 0.2s;
+}
+
+@media (width < 1024px) {
+  :root {
+    --content-padding: 40px;
+    --section-gap: 80px;
+    --frame-size: 56px;
+  }
+}
+
+@media (width < 640px) {
+  :root {
+    --content-padding: 16px;
+    --section-gap: 56px;
+    --gap: 16px;
+    --frame-offset: 12px;
+    --frame-size: 36px;
+    --frame-thickness: 4px;
+  }
+}
