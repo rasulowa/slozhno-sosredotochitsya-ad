@@ -1,10 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="Сложно сосредоточиться: что нас отвлекает и как вернуть фокус без насилия над собой."
+    />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
@@ -35,6 +49,177 @@
           </li>
         </ul>
       </nav>
+      <p class="header__rec">
+        <span class="header__rec-dot" aria-hidden="true"></span>
+        REC
+      </p>
+      <h1 class="header__title">Сложно сосредоточиться</h1>
+      <p class="header__subtitle">
+        Заметки о том, как не потерять мысль, когда вокруг уведомления, вкладки
+        и мороженое.
+      </p>
+      <a class="header__scroll-link" href="#reasons">Листайте вниз</a>
     </header>
+
+    <main class="content">
+      <section class="reasons" id="reasons">
+        <h2 class="section-title">Что нас отвлекает</h2>
+        <p class="section-lead">
+          Внимание похоже на плёнку в старой камере: кадров немного, и каждый
+          лишний сюжет отнимает место у главного. Вот три вещи, которые чаще
+          всего портят кадр.
+        </p>
+        <ul class="reasons__list">
+          <li class="reasons__item">
+            <article class="card">
+              <img
+                class="card__image"
+                src="./images/tape.png"
+                alt="Ретро-кассета, окошки старого интерфейса и курсор мыши на фиолетовом фоне"
+                width="900"
+                height="600"
+                loading="lazy"
+              />
+              <h3 class="card__title">Бесконечный шум</h3>
+              <p class="card__text">
+                Уведомления, чаты и десяток открытых вкладок говорят
+                одновременно. Мозг честно пытается слушать всех сразу и в итоге
+                не слышит никого.
+              </p>
+            </article>
+          </li>
+          <li class="reasons__item">
+            <article class="card">
+              <img
+                class="card__image"
+                src="./images/books.png"
+                alt="Высокая стопка ярких книг с розовой чашкой на вершине"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+              <h3 class="card__title">Список «надо прочитать»</h3>
+              <p class="card__text">
+                Чем выше стопка отложенного, тем труднее начать с чего-то
+                одного. Выбор из двадцати дел съедает силы быстрее, чем само
+                дело.
+              </p>
+            </article>
+          </li>
+          <li class="reasons__item">
+            <article class="card">
+              <img
+                class="card__image"
+                src="./images/ice-cream.png"
+                alt="Улыбчивая жёлтая креманка с мороженым, вишенкой и вафельными трубочками"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+              <h3 class="card__title">Маленькие радости</h3>
+              <p class="card__text">
+                Перекус, смешное видео, ещё одна серия. Каждая мелочь приятна,
+                но вместе они превращают рабочий вечер в долгое «я только на
+                минуточку».
+              </p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="tips" id="tips">
+        <h2 class="section-title">Пять способов вернуть фокус</h2>
+        <ul class="tips__list">
+          <li class="tips__item">
+            <h3 class="tips__title">Одно окно</h3>
+            <p class="tips__text">
+              Оставьте на экране только то, с чем работаете сейчас. Остальное
+              закройте или сверните.
+            </p>
+          </li>
+          <li class="tips__item">
+            <h3 class="tips__title">Таймер на 25 минут</h3>
+            <p class="tips__text">
+              Короткий отрезок легче начать. После сигнала — пауза на пять
+              минут.
+            </p>
+          </li>
+          <li class="tips__item">
+            <h3 class="tips__title">Телефон в другой комнате</h3>
+            <p class="tips__text">
+              Если для проверки сообщений нужно встать, желание проверять
+              заметно слабеет.
+            </p>
+          </li>
+          <li class="tips__item">
+            <h3 class="tips__title">Три дела на сегодня</h3>
+            <p class="tips__text">
+              Короткий список вместо бесконечного. Закончили три — можно
+              выдохнуть.
+            </p>
+          </li>
+          <li class="tips__item">
+            <h3 class="tips__title">Запишите отвлекающую мысль</h3>
+            <p class="tips__text">
+              Заметка на бумаге освобождает голову: мысль никуда не денется, а
+              вы не уйдёте за ней в браузер.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="pause" id="pause">
+        <h2 class="section-title pause__title">Иногда нужна пауза</h2>
+        <p class="section-lead pause__text">
+          Сосредоточенность не работает без отдыха. Выйдите на улицу без
+          наушников, посмотрите вдаль и дайте глазам отдохнуть от экрана — к
+          задаче вы вернётесь быстрее, чем кажется.
+        </p>
+        <img
+          class="pause__image"
+          src="./images/street.png"
+          alt="Тихая розовая улочка с невысокими домами, проводами и цветущими деревьями"
+          width="900"
+          height="600"
+          loading="lazy"
+        />
+        <img
+          class="pause__banner"
+          src="./images/sunset.png"
+          alt="Закат над морем: солнце между гор, птицы и розово-фиолетовое небо"
+          width="1500"
+          height="600"
+          loading="lazy"
+        />
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">Нажмите «стоп» и запишите мысль</h2>
+      <p class="footer__text">
+        Хотите узнать, как работает внимание, — начните с обзорной статьи.
+      </p>
+      <a
+        class="footer__link"
+        href="https://ru.wikipedia.org/wiki/Внимание"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Статья о внимании</a
+      >
+      <address class="footer__contacts">
+        <a class="footer__contact-link" href="mailto:hello@example.com"
+          >hello@example.com</a
+        >
+        <a class="footer__contact-link" href="tel:+79000000000"
+          >+7 (900) 000-00-00</a
+        >
+      </address>
+      <p class="footer__copyright">
+        <small
+          >© <time datetime="2026">2026</time> Учебный проект «Сложно
+          сосредоточиться»</small
+        >
+      </p>
+    </footer>
   </body>
 </html>
