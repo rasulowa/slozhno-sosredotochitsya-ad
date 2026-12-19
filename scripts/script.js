@@ -5,42 +5,35 @@ const themeButtons = document.querySelectorAll(
   ".header__theme-menu-button"
 );
 
-const availableThemes = ["light", "dark", "auto"];
+const themes = ["light", "dark", "auto"];
 
 function getSavedTheme() {
   try {
     const savedTheme = localStorage.getItem(THEME_KEY);
 
-    if (availableThemes.includes(savedTheme)) {
-      return savedTheme;
-    }
-  } catch (error) {
-    console.warn("Не удалось прочитать сохранённую тему.", error);
+    return themes.includes(savedTheme) ? savedTheme : "auto";
+  } catch {
+    return "auto";
   }
-
-  return "auto";
 }
 
 function updateActiveButton(theme) {
   themeButtons.forEach((button) => {
-    button.classList.remove("header__theme-menu-button_active");
-    button.removeAttribute("disabled");
-  });
-
-  const activeButton = [...themeButtons].find((button) =>
-    button.classList.contains(
+    const isActive = button.classList.contains(
       `header__theme-menu-button_type_${theme}`
-    )
-  );
+    );
 
-  if (activeButton) {
-    activeButton.classList.add("header__theme-menu-button_active");
-    activeButton.disabled = true;
-  }
+    button.classList.toggle(
+      "header__theme-menu-button_active",
+      isActive
+    );
+
+    button.disabled = isActive;
+  });
 }
 
 function setTheme(theme) {
-  if (!availableThemes.includes(theme)) {
+  if (!themes.includes(theme)) {
     theme = "auto";
   }
 
@@ -54,17 +47,11 @@ function setTheme(theme) {
 
   try {
     localStorage.setItem(THEME_KEY, theme);
-  } catch (error) {
-    console.warn("Не удалось сохранить цветовую схему.", error);
+  } catch {
+    // Страница продолжает работать без сохранения темы.
   }
 
   updateActiveButton(theme);
-}
-
-function initTheme() {
-  const savedTheme = getSavedTheme();
-
-  setTheme(savedTheme);
 }
 
 themeButtons.forEach((button) => {
@@ -77,10 +64,10 @@ themeButtons.forEach((button) => {
       return;
     }
 
-    const selectedTheme = themeClass.split("_type_")[1];
+    const theme = themeClass.split("_type_")[1];
 
-    setTheme(selectedTheme);
+    setTheme(theme);
   });
 });
 
-initTheme();
+setTheme(getSavedTheme());
