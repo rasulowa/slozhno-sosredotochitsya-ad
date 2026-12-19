@@ -5,7 +5,45 @@ const themeButtons = document.querySelectorAll(
   ".header__theme-menu-button"
 );
 
+const availableThemes = ["light", "dark", "auto"];
+
+function getSavedTheme() {
+  try {
+    const savedTheme = localStorage.getItem(THEME_KEY);
+
+    if (availableThemes.includes(savedTheme)) {
+      return savedTheme;
+    }
+  } catch (error) {
+    console.warn("Не удалось прочитать сохранённую тему.", error);
+  }
+
+  return "auto";
+}
+
+function updateActiveButton(theme) {
+  themeButtons.forEach((button) => {
+    button.classList.remove("header__theme-menu-button_active");
+    button.removeAttribute("disabled");
+  });
+
+  const activeButton = [...themeButtons].find((button) =>
+    button.classList.contains(
+      `header__theme-menu-button_type_${theme}`
+    )
+  );
+
+  if (activeButton) {
+    activeButton.classList.add("header__theme-menu-button_active");
+    activeButton.disabled = true;
+  }
+}
+
 function setTheme(theme) {
+  if (!availableThemes.includes(theme)) {
+    theme = "auto";
+  }
+
   document.documentElement.classList.remove(
     "theme-light",
     "theme-dark",
@@ -23,41 +61,10 @@ function setTheme(theme) {
   updateActiveButton(theme);
 }
 
-function updateActiveButton(theme) {
-  themeButtons.forEach((button) => {
-    button.classList.remove("header__theme-menu-button_active");
-    button.removeAttribute("disabled");
-  });
-
-  const activeButton = document.querySelector(
-    `.header__theme-menu-button_type_${theme}`
-  );
-
-  if (activeButton) {
-    activeButton.classList.add("header__theme-menu-button_active");
-    activeButton.setAttribute("disabled", "");
-  }
-}
-
-function getSavedTheme() {
-  try {
-    const savedTheme = localStorage.getItem(THEME_KEY);
-
-    if (["light", "dark", "auto"].includes(savedTheme)) {
-      return savedTheme;
-    }
-  } catch (error) {
-    console.warn("Не удалось прочитать сохранённую тему.", error);
-  }
-
-  return "auto";
-}
-
 function initTheme() {
-  const theme = getSavedTheme();
+  const savedTheme = getSavedTheme();
 
-  document.documentElement.classList.add(`theme-${theme}`);
-  updateActiveButton(theme);
+  setTheme(savedTheme);
 }
 
 themeButtons.forEach((button) => {
