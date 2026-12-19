@@ -1,5 +1,6 @@
-
 :root.theme-light {
+  color-scheme: light;
+
   --accent-color: #ff8dcb;
   --accent-text-color: #353430;
   --main-text-color: #353430;
@@ -22,6 +23,8 @@
 
 @media (prefers-color-scheme: light) {
   :root:not(.theme-dark) {
+    color-scheme: light;
+
     --accent-color: #ff8dcb;
     --accent-text-color: #353430;
     --main-text-color: #353430;
@@ -31,6 +34,11 @@
     --background-image: url("../images/cover-image-light.png");
     --button-color: #353430;
     --button-hover-color: rgba(50, 49, 45, 0.4);
+  }
+
+  :root:not(.theme-dark) .page {
+    background-color: var(--background-color);
+    background-image: var(--background-image);
   }
 
   :root:not(.theme-dark) .header__rec {
