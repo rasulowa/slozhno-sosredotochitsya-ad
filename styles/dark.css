@@ -1,30 +1,29 @@
+:root.theme-dark {
+  --accent-color: #ff0070;
+  --accent-text-color: #000028;
+  --main-text-color: #f1b2ce;
+  --title-color: #db00ff;
+  --heading-color: #ff0070;
+  --background-color: #000028;
+  --background-image: url("../images/cover-image-dark.png");
+  --button-color: #ff0070;
+  --button-hover-color: rgba(255, 0, 112, 0.4);
+
+  color-scheme: dark;
+}
 
 @media (prefers-color-scheme: dark) {
   :root:not(.theme-light) {
-    --color-bg: #000633;
-    --color-text: #f3f0ff;
-    --color-text-muted: #c9c4f0;
-    --color-accent: #ff0070;
-    --color-accent-contrast: #000633;
-    --color-surface: rgba(255, 255, 255, 0.08);
-    --color-border: rgba(255, 255, 255, 0.3);
-    --header-image: url("../images/cover-image-dark.png");
-    --footer-image: url("../images/cover-image-dark.png");
-    --rec-display: flex;
+    --accent-color: #ff0070;
+    --accent-text-color: #000028;
+    --main-text-color: #f1b2ce;
+    --title-color: #db00ff;
+    --heading-color: #ff0070;
+    --background-color: #000028;
+    --background-image: url("../images/cover-image-dark.png");
+    --button-color: #ff0070;
+    --button-hover-color: rgba(255, 0, 112, 0.4);
+
+    color-scheme: dark;
   }
-}
-
-:root.theme-dark {
-  --color-bg: #000633;
-  --color-text: #f3f0ff;
-  --color-text-muted: #c9c4f0;
-  --color-accent: #ff0070;
-  --color-accent-contrast: #000633;
-  --color-surface: rgba(255, 255, 255, 0.08);
-  --color-border: rgba(255, 255, 255, 0.3);
-  --header-image: url("../images/cover-image-dark.png");
-  --footer-image: url("../images/cover-image-dark.png");
-  --rec-display: flex;
-
-  color-scheme: dark;
 }
