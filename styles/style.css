@@ -1,6 +1,6 @@
-
 .page {
-  min-width: 320px;
+  width: 100%;
+  min-width: 0;
   color: var(--main-text-color);
   background-color: var(--background-color);
   background-image: var(--background-image);
@@ -14,8 +14,8 @@
 .footer {
   position: relative;
   display: flex;
-  box-sizing: border-box;
   width: 100%;
+  min-width: 0;
   min-height: 668px;
   height: 100vh;
   padding: var(--page-padding);
@@ -117,17 +117,20 @@
 }
 
 .header__title {
+  width: 100%;
   max-width: 900px;
   color: var(--title-color);
-  font-size: clamp(7.25rem, 0.5625rem + 14vw, 9.8125rem);
+  font-size: clamp(5rem, 1rem + 12vw, 9.8125rem);
   font-weight: 700;
   line-height: 0.83;
+  overflow-wrap: anywhere;
   text-shadow: 4px 4px 0 var(--accent-color);
 }
 
 .header__description {
   align-self: flex-end;
   width: 50%;
+  max-width: 100%;
   margin-top: 40px;
   background-color: var(--accent-color);
   color: var(--accent-text-color);
@@ -138,6 +141,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--section-gap);
+  width: 100%;
   min-width: 0;
   padding: 60px var(--page-padding);
 }
@@ -146,6 +150,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   gap: var(--content-gap);
+  width: 100%;
   min-width: 0;
 }
 
@@ -186,6 +191,7 @@
   color: var(--main-text-color);
   font-size: 18px;
   line-height: 1.3;
+  overflow-wrap: break-word;
 }
 
 .section_type_tips {
@@ -217,6 +223,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+  width: 100%;
   min-width: 0;
 }
 
@@ -272,14 +279,16 @@
 }
 
 .footer__title {
+  max-width: 100%;
   color: var(--title-color);
-  font-size: clamp(7.25rem, 0.5625rem + 14vw, 9.8125rem);
+  font-size: clamp(5rem, 1rem + 12vw, 9.8125rem);
   font-weight: 700;
   line-height: 0.83;
+  overflow-wrap: anywhere;
   text-shadow: 4px 4px 0 var(--accent-color);
 }
 
-/* Планшеты: 768–1024 px */
+/* Планшеты */
 
 @media (min-width: 768px) and (max-width: 1024px) {
   :root {
@@ -288,7 +297,7 @@
 
   .header__title,
   .footer__title {
-    font-size: clamp(7.25rem, 1rem + 13vw, 9.8125rem);
+    font-size: clamp(6rem, 10vw, 8rem);
   }
 
   .header__description {
@@ -308,7 +317,7 @@
   }
 }
 
-/* Мобильные устройства: до 767 px */
+/* Мобильные устройства */
 
 @media (max-width: 767px) {
   :root {
@@ -347,8 +356,8 @@
   .header__title,
   .footer__title {
     max-width: 100%;
-    font-size: clamp(3.5rem, 1.2rem + 12vw, 7.25rem);
-    line-height: 0.83;
+    font-size: clamp(3.5rem, 1rem + 10vw, 5.5rem);
+    line-height: 0.9;
   }
 
   .header__description {
