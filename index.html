@@ -1,36 +1,33 @@
-
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="dark light">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="Сложно сосредоточиться: что отвлекает нас от дел и как вернуть внимание."
+    />
     <title>Сложно сосредоточиться</title>
-
-    <link rel="icon" href="./images/favicon.ico">
-    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
-
-    <link rel="stylesheet" href="./fonts/fonts.css">
-    <link rel="stylesheet" href="./styles/variables.css">
-    <link rel="stylesheet" href="./styles/globals.css">
-    <link rel="stylesheet" href="./styles/style.css">
-    <link rel="stylesheet" href="./styles/dark.css">
-    <link rel="stylesheet" href="./styles/light.css">
-
-    <script src="./scripts/script.js" defer></script>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <script src="./scripts/script.js"></script>
   </head>
-
   <body class="page">
     <header class="header decorated-zone">
-      <span class="header__rec" aria-hidden="true">REC</span>
-
-      <nav class="header__theme-menu" aria-label="Выбор цветовой схемы">
+      <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_type_light"
-              type="button"
             >
               День
             </button>
@@ -38,7 +35,6 @@
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              type="button"
               disabled
             >
               Авто
@@ -47,199 +43,150 @@
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_type_dark"
-              type="button"
             >
               Неон
             </button>
           </li>
         </ul>
       </nav>
-
-      <h1 class="header__title">Сложно сосредоточиться</h1>
-
-      <p class="header__description">
-        Почему сосредоточиться так сложно, особенно когда вокруг столько
-        интересного?
-      </p>
+      <div class="header__content">
+        <h1 class="header__title">Сложно сосредоточиться</h1>
+        <p class="header__description">
+          Мысли разбегаются, уведомления мигают, а дедлайн всё ближе. Разберёмся,
+          что мешает вниманию и как вернуть фокус без героических усилий.
+        </p>
+      </div>
     </header>
 
-    <main class="main">
-      <section class="section section_type_why">
-        <h2 class="section__title">
-          Почему сосредоточиться так сложно
-        </h2>
-
-        <div class="section__content">
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Многозадачность
-            </h3>
-            <p class="article__text">
-              Особенно сложно сосредоточиться, когда задач много и все они
-              требуют внимания. Даже небольшие отвлечения могут мешать
-              сосредоточиться на главном. В результате становится труднее
-              выполнять работу последовательно и сохранять внимание.
-            </p>
-          </article>
-
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Еда
-            </h3>
-            <p class="article__text">
-              Некоторые продукты и привычки питания могут влиять на
-              самочувствие и работоспособность. Важно соблюдать регулярный
-              режим питания и выбирать разнообразную пищу.
-            </p>
-          </article>
-
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Гаджеты
-            </h3>
-            <p class="article__text">
-              Уведомления, сообщения и постоянное переключение между
-              приложениями отвлекают от текущей задачи. Когда внимание
-              постоянно переключается, возвращаться к работе становится
-              сложнее.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section_type_tips">
-        <h2 class="section__title">
-          Что помогает сосредоточиться
-        </h2>
-
-        <div class="section__content">
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Правильное питание
-            </h3>
-            <p class="article__text">
-              Сбалансированное питание помогает поддерживать нормальную
-              работоспособность. Не стоит пропускать основные приёмы пищи.
-            </p>
-          </article>
-
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Прогулки
-            </h3>
-            <p class="article__text">
-              Небольшая прогулка помогает отвлечься от экрана, сменить
-              обстановку и вернуться к занятиям с новыми силами.
-            </p>
-          </article>
-
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Планирование
-            </h3>
-            <p class="article__text">
-              Составьте список дел и определите, какие задачи наиболее
-              важны. Разделение большой работы на небольшие этапы помогает
-              организовать время.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section_type_how">
-        <h2 class="section__title">
-          Как сосредоточиться на чём-то одном
-        </h2>
-
-        <div class="section__content">
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Выделите время для работы
-            </h3>
-            <p class="article__text">
-              Определите промежуток времени, в течение которого вы будете
-              заниматься одной задачей. Постарайтесь не отвлекаться на
-              посторонние дела.
-            </p>
-          </article>
-
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Уберите отвлекающие факторы
-            </h3>
-            <p class="article__text">
-              Отключите ненужные уведомления и закройте вкладки, которые
-              не относятся к текущей работе. Подготовьте удобное рабочее
-              место.
-            </p>
-          </article>
-
-          <article class="article">
-            <h3 class="article__title article__title_accent">
-              Делайте перерывы
-            </h3>
-            <p class="article__text">
-              Не забывайте отдыхать между рабочими этапами. Короткие
-              перерывы помогают восстановить внимание и продолжить работу.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="gallery" aria-label="Галерея изображений">
-        <h2 class="gallery__title">А если хочется отвлечься?</h2>
-
-        <ul class="gallery__list">
-          <li class="gallery__item gallery__item_sunset">
-            <img
-              class="gallery__image"
-              src="./images/sunset.png"
-              alt="Красивый закат на горизонте"
-              loading="lazy"
-            >
+    <main class="content">
+      <section class="causes">
+        <h2 class="causes__title">Что нас отвлекает</h2>
+        <ul class="causes__list">
+          <li class="causes__item">
+            <article class="cause-card">
+              <img
+                class="cause-card__image"
+                src="./images/street.png"
+                alt="Тихая розовая улица японского города с лапшичной и деревьями сакуры"
+                width="900"
+                height="600"
+              />
+              <h3 class="cause-card__title">Шум вокруг</h3>
+              <p class="cause-card__text">
+                Разговоры за стеной, сигналы машин и музыка из чужих наушников
+                постоянно перетягивают внимание. Мозгу нужно время, чтобы
+                вернуться к задаче после каждого звука.
+              </p>
+              <p class="cause-card__text">
+                Помогают наушники с шумоподавлением или спокойная комната без
+                лишних звуков.
+              </p>
+            </article>
           </li>
-
-          <li class="gallery__item gallery__item_ice-cream">
-            <img
-              class="gallery__image"
-              src="./images/ice-cream.png"
-              alt="Мороженое"
-              loading="lazy"
-            >
+          <li class="causes__item">
+            <article class="cause-card">
+              <img
+                class="cause-card__image"
+                src="./images/books.png"
+                alt="Высокая стопка разноцветных книг с чашкой кофе сверху"
+                width="600"
+                height="600"
+              />
+              <h3 class="cause-card__title">Слишком много дел</h3>
+              <p class="cause-card__text">
+                Когда на столе десяток открытых задач, внимание прыгает с одной
+                на другую и ни одна не двигается вперёд.
+              </p>
+              <p class="cause-card__text">
+                Выберите одну главную задачу на ближайший час, остальные
+                запишите и отложите.
+              </p>
+            </article>
           </li>
-
-          <li class="gallery__item gallery__item_tape">
-            <img
-              class="gallery__image"
-              src="./images/tape.png"
-              alt="Кассета"
-              loading="lazy"
-            >
+          <li class="causes__item">
+            <article class="cause-card">
+              <img
+                class="cause-card__image"
+                src="./images/ice-cream.png"
+                alt="Веселая чаша с мороженым, клубникой и вафельными трубочками"
+                width="600"
+                height="600"
+              />
+              <h3 class="cause-card__title">Желание отдохнуть</h3>
+              <p class="cause-card__text">
+                Усталость маскируется под скуку, и рука сама тянется за
+                сладким или лентой новостей.
+              </p>
+              <p class="cause-card__text">
+                Небольшой перерыв и стакан воды работают лучше, чем ещё один
+                час через силу.
+              </p>
+            </article>
           </li>
-
-          <li class="gallery__item gallery__item_books">
-            <img
-              class="gallery__image"
-              src="./images/books.png"
-              alt="Книги"
-              loading="lazy"
-            >
-          </li>
-
-          <li class="gallery__item gallery__item_street">
-            <img
-              class="gallery__image"
-              src="./images/street.png"
-              alt="Городская улица"
-              loading="lazy"
-            >
+          <li class="causes__item">
+            <article class="cause-card">
+              <img
+                class="cause-card__image"
+                src="./images/tape.png"
+                alt="Ретро-кассета в окружении пиксельных окон и курсора"
+                width="900"
+                height="600"
+              />
+              <h3 class="cause-card__title">Бесконечные вкладки</h3>
+              <p class="cause-card__text">
+                Каждая открытая вкладка напоминает о незавершённом деле.
+                Браузер превращается в склад отвлекающих мелочей.
+              </p>
+              <p class="cause-card__text">
+                Закройте всё лишнее и оставьте только то, что нужно для
+                текущей задачи.
+              </p>
+            </article>
           </li>
         </ul>
       </section>
+
+      <section class="technique">
+        <h2 class="technique__title">Как вернуть фокус</h2>
+        <p class="technique__text">
+          Начните с простого правила: работайте короткими отрезками по
+          <time datetime="PT25M">25 минут</time>
+          и делайте перерыв между ними. Так задача перестаёт казаться
+          бесконечной.
+        </p>
+        <ol class="technique__steps">
+          <li class="technique__step">Выберите одну задачу.</li>
+          <li class="technique__step">Уберите телефон и закройте лишние вкладки.</li>
+          <li class="technique__step">Поставьте таймер и работайте без остановок.</li>
+          <li class="technique__step">Отдохните пять минут и повторите.</li>
+        </ol>
+      </section>
     </main>
 
-    <footer class="footer decorated-zone">
-      <h2 class="footer__title">Сосредоточься</h2>
+    <footer class="footer">
+      <img
+        class="footer__image"
+        src="./images/sunset.png"
+        alt="Закат над морем и горами с птицами в небе"
+        width="1500"
+        height="600"
+      />
+      <div class="footer__content">
+        <h2 class="footer__title">Готовы начать?</h2>
+        <address class="footer__contacts">
+          <a class="footer__link" href="tel:+78005553535">8 800 555-35-35</a>
+          <a class="footer__link" href="mailto:hello@focus.example"
+            >hello@focus.example</a
+          >
+          <a
+            class="footer__link"
+            href="https://ru.wikipedia.org/wiki/Метод_помидора"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Подробнее о методе помидора</a
+          >
+        </address>
+      </div>
     </footer>
   </body>
 </html>
