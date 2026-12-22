@@ -48,7 +48,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-background: #02041f;
+    --color-background: #00022e;
     --color-surface: #0b0f46;
     --color-text: #f3f1ff;
     --color-text-muted: #b9b6e6;
