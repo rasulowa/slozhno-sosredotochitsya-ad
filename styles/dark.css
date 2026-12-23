@@ -1,6 +1,18 @@
+/*
+  Специально для тёмной темы при наличии класса,
+  здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
 :root.theme-dark {
+  --text-color: #ffbbdc;
+  --background-color: #010028;
+  --accent-color: #ff0070;
+  --heading-color: #ff0070;
+  --title-color: #de00ff;
+  --corner-color: #ff0070;
+  --cover-image: url('../images/cover-image-dark.png');
+  --rec-display: flex;
+
   color-scheme: dark;
-  --bg-color: #000028; --text-color: #f1b2ce; --accent-color: #ff0070;
-  --accent-text-color: #000028; --title-shadow: #ff0070;
-  --cover-image: url("../images/cover-image-dark.png"); --rec-display: block;
 }
