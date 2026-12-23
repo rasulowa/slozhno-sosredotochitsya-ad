@@ -1,6 +1,33 @@
+/*
+  Специально для светлой темы при наличии класса.
+  Здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
 :root.theme-light {
+  --text-color: #010028;
+  --background-color: #fff0f7;
+  --accent-color: #ff8dcb;
+  --heading-color: #010028;
+  --title-color: #ffbbdc;
+  --corner-color: #010028;
+  --cover-image: url('../images/cover-image-light.png');
+  --rec-display: none;
+
   color-scheme: light;
-  --bg-color: #fff1f7; --text-color: #353430; --accent-color: #ff8dcb;
-  --accent-text-color: #353430; --title-shadow: #ff8dcb;
-  --cover-image: url("../images/cover-image-light.png"); --rec-display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --text-color: #010028;
+    --background-color: #fff0f7;
+    --accent-color: #ff8dcb;
+    --heading-color: #010028;
+    --title-color: #ffbbdc;
+    --corner-color: #010028;
+    --cover-image: url('../images/cover-image-light.png');
+    --rec-display: none;
+
+    color-scheme: light;
+  }
 }
